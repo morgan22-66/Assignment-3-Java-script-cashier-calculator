@@ -1,0 +1,43 @@
+body{
+    display: flex;
+    margin:0;
+    font-family: arial;
+    background-color: rgb(145, 144, 144);
+}
+section{
+    flex:1;
+    min-height: 100vh;
+    border: 1px solid white;
+    padding: 10px;
+}
+h2{
+    background-color: lightgray;
+    color:white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 0;
+}
+button{
+    background-color: skyblue;
+    border: 1px;
+    padding: 8px 15px;
+    cursor:pointer;
+}
+#units{
+    width:40px;
+}
+#keypad{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:5px;
+    width:150px;
+    margin: 25px;
+}
+#keypad button{
+    padding: 10px;
+}
+#pay{
+    display: block;
+    margin-left: auto;
+    width: 130px;
+}
